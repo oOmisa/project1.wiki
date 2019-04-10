@@ -1,3 +1,4 @@
 Welcome to the project1 wiki!
 gyfyfyfuo
-[[project2]]
+
+[[project2hugk]]
